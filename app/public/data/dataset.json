@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Maga Mortality",
-    "asOfDate": "2026-12-03",
-    "updatedAt": "2026-12-03T07:04:38.771Z",
+    "asOfDate": "2026-12-04",
+    "updatedAt": "2026-12-04T14:44:03.547Z",
     "notes": "Auto-updated via GitHub Actions ingestion. Review sources/estimates for correctness before treating as final."
   },
   "topics": [
@@ -42,6 +42,370 @@
     }
   ],
   "items": [
+    {
+      "id": "i_05f25445698d",
+      "type": "policy",
+      "title": "Supplement to Commission Guidance Regarding Proxy Voting Responsibilities of Investment Advisers",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_2a87c4b73e96",
+      "type": "policy",
+      "title": "Foreign-Trade Zone (FTZ) 26, Notification of Proposed Production Activity; Huali Group (U.S.) LLC; (Vinyl Flooring); Chatsworth, Georgia",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_3257a2af5dc2",
+      "type": "event",
+      "title": "ProPublica: A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_3c5bc5629529",
+      "type": "policy",
+      "title": "Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_42d477347ec7",
+      "type": "policy",
+      "title": "Stainless Steel Flanges From India: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_52d69d051d17",
+      "type": "policy",
+      "title": "Heavy Walled Rectangular Welded Carbon Steel Pipes and Tubes From the Republic of Korea: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_68f2a39599e0",
+      "type": "policy",
+      "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From the People's Republic of China: Final Results of the Expedited Third Sunset Review of the Antidumping Duty Order",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_6c381c92f26b",
+      "type": "policy",
+      "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From China: Final Results of the Expedited Third Sunset Review of the Countervailing Duty Order",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_7b66a7f0e077",
+      "type": "policy",
+      "title": "Deerpath Funding V, LP; Surrender of License of Small Business Investment Company",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_81e70e05195d",
+      "type": "policy",
+      "title": "National Institute on Deafness and Other Communication Disorders; Notice of Meeting",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_8bd9314aa0fd",
+      "type": "policy",
+      "title": "Foreign-Trade Zone 75; Application for Production Authority; Catalina Components Inc.; (Vehicle PRV Flaps); Chandler, Arizona",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_8d4781c0b193",
+      "type": "policy",
+      "title": "Foreign-Trade Zone (FTZ) 64, Notification of Proposed Production Activity; Sandvik Mining and Construction USA, LLC; (Rotary Drill Rigs); Alachua, Florida",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_96c2b72f4a4f",
+      "type": "policy",
+      "title": "AP1000 Design Certification Renewal; Withdrawal",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_a04f98ac5183",
+      "type": "policy",
+      "title": "Administrative Detention of Tobacco Products",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_ae41fd288e0e",
+      "type": "policy",
+      "title": "Certain Paper Plates from the People's Republic of China: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2026",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_b3306d3ed0b5",
+      "type": "policy",
+      "title": "Federal Sector Labor Arbitration",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_b44e5a3718d9",
+      "type": "policy",
+      "title": "Circular Welded Carbon-Quality Steel Pipe From United Arab Emirates: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_bd04da512345",
+      "type": "policy",
+      "title": "Notice of the Rescission of Guidance Documents",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_c9d2e4106419",
+      "type": "policy",
+      "title": "Air Quality Plan; California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_cf26915b8e6a",
+      "type": "policy",
+      "title": "Senior Executive Service Performance Review Board",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_d9b6cc4dea83",
+      "type": "policy",
+      "title": "Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_f3f32426e41d",
+      "type": "policy",
+      "title": "New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines: Final Action",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_f60aa4b3ef3c",
+      "type": "event",
+      "title": "ProPublica: A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up?",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_f61086327862",
+      "type": "policy",
+      "title": "Foreign-Trade Zone (FTZ) 152, Notification of Proposed Production Activity; The Braun Corporation; (Wheelchair-Accessible Vehicles and Mobility Transportation); Winamac, Indiana",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_ff37f9ce783a",
+      "type": "policy",
+      "title": "Certain Hot-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_ffa7c66a662c",
+      "type": "policy",
+      "title": "Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_ffc75caaee55",
+      "type": "policy",
+      "title": "Foreign-Trade Zone 173-Grays Harbor, Washington; Application for Reorganization/Expansion",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-04",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_0c90ad2cefa3",
+      "type": "event",
+      "title": "ProPublica: He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
+      "date": "2026-12-03",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
     {
       "id": "i_12973b1efdf5",
       "type": "event",
@@ -59719,6 +60083,342 @@
   ],
   "estimates": [
     {
+      "id": "e_013c46df1bd7",
+      "itemId": "i_81e70e05195d",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.956Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_01723158b037",
+      "itemId": "i_f60aa4b3ef3c",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:03.544Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_18a9efd00500",
+      "itemId": "i_05f25445698d",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.955Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_211d17dc65ae",
+      "itemId": "i_f3f32426e41d",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.953Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_29686b90002f",
+      "itemId": "i_cf26915b8e6a",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.957Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_2efb71969240",
+      "itemId": "i_6c381c92f26b",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.957Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_37afa4f6aa68",
+      "itemId": "i_3c5bc5629529",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.955Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_4bbb2f1eb6c4",
+      "itemId": "i_b44e5a3718d9",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.960Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_53742f2192b8",
+      "itemId": "i_68f2a39599e0",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.961Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_56ffdec0e323",
+      "itemId": "i_b3306d3ed0b5",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.961Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_59dfab9cc8d1",
+      "itemId": "i_ffc75caaee55",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.958Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_71eded687f3e",
+      "itemId": "i_3257a2af5dc2",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:03.544Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_7cef6e35bec9",
+      "itemId": "i_a04f98ac5183",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.962Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_92f08365d5a4",
+      "itemId": "i_ae41fd288e0e",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.959Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_9d947e833336",
+      "itemId": "i_8d4781c0b193",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.958Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_9ef0e839ef71",
+      "itemId": "i_bd04da512345",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.956Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_b132fd7c27fd",
+      "itemId": "i_d9b6cc4dea83",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.954Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_b2ddd44ab980",
+      "itemId": "i_ff37f9ce783a",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.961Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_bc0e82bea255",
+      "itemId": "i_ffa7c66a662c",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.954Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_bc6bfe512ae9",
+      "itemId": "i_2a87c4b73e96",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.956Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_c7515c402635",
+      "itemId": "i_f61086327862",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.959Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_c96e62c6c199",
+      "itemId": "i_52d69d051d17",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.960Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_cb3d377da0d3",
+      "itemId": "i_7b66a7f0e077",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.958Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_cc65faa2e553",
+      "itemId": "i_96c2b72f4a4f",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.951Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_ccc5212ed8ce",
+      "itemId": "i_8bd9314aa0fd",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.957Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_de9c124f04bb",
+      "itemId": "i_c9d2e4106419",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.954Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_fe02f7fdfd7b",
+      "itemId": "i_42d477347ec7",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-04",
+      "lastUpdatedAt": "2026-12-04T14:44:01.960Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_505cb968d1a6",
+      "itemId": "i_0c90ad2cefa3",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-03",
+      "lastUpdatedAt": "2026-12-04T14:44:03.545Z",
+      "supersedesEstimateId": null
+    },
+    {
       "id": "e_027087b5f105",
       "itemId": "i_bd04cc0520f9",
       "attributionType": "direct",
@@ -59955,7 +60655,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-02",
-      "lastUpdatedAt": "2026-12-03T07:04:38.767Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.545Z",
       "supersedesEstimateId": null
     },
     {
@@ -59979,7 +60679,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-02",
-      "lastUpdatedAt": "2026-12-03T07:04:38.768Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.546Z",
       "supersedesEstimateId": null
     },
     {
@@ -60015,7 +60715,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-02",
-      "lastUpdatedAt": "2026-12-03T07:04:38.768Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.546Z",
       "supersedesEstimateId": null
     },
     {
@@ -60183,7 +60883,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-01",
-      "lastUpdatedAt": "2026-12-03T07:04:38.769Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.546Z",
       "supersedesEstimateId": null
     },
     {
@@ -60279,7 +60979,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-01",
-      "lastUpdatedAt": "2026-12-03T07:04:38.769Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.546Z",
       "supersedesEstimateId": null
     },
     {
@@ -60327,7 +61027,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-01",
-      "lastUpdatedAt": "2026-12-03T07:04:38.769Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.546Z",
       "supersedesEstimateId": null
     },
     {
@@ -60639,7 +61339,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-30",
-      "lastUpdatedAt": "2026-12-03T07:04:38.769Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.546Z",
       "supersedesEstimateId": null
     },
     {
@@ -61047,7 +61747,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-25",
-      "lastUpdatedAt": "2026-12-03T07:04:38.770Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.546Z",
       "supersedesEstimateId": null
     },
     {
@@ -61059,7 +61759,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-25",
-      "lastUpdatedAt": "2026-12-03T07:04:38.770Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.547Z",
       "supersedesEstimateId": null
     },
     {
@@ -61155,7 +61855,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-25",
-      "lastUpdatedAt": "2026-12-03T07:04:38.769Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.546Z",
       "supersedesEstimateId": null
     },
     {
@@ -61287,7 +61987,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-25",
-      "lastUpdatedAt": "2026-12-03T07:04:38.770Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.547Z",
       "supersedesEstimateId": null
     },
     {
@@ -61383,7 +62083,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-24",
-      "lastUpdatedAt": "2026-12-03T07:04:38.770Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.547Z",
       "supersedesEstimateId": null
     },
     {
@@ -61431,7 +62131,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-24",
-      "lastUpdatedAt": "2026-12-03T07:04:38.770Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.547Z",
       "supersedesEstimateId": null
     },
     {
@@ -61599,7 +62299,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-24",
-      "lastUpdatedAt": "2026-12-03T07:04:38.770Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.547Z",
       "supersedesEstimateId": null
     },
     {
@@ -61707,7 +62407,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-23",
-      "lastUpdatedAt": "2026-12-03T07:04:38.771Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.547Z",
       "supersedesEstimateId": null
     },
     {
@@ -61863,7 +62563,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-23",
-      "lastUpdatedAt": "2026-12-03T07:04:38.771Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.547Z",
       "supersedesEstimateId": null
     },
     {
@@ -62019,7 +62719,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-11-21",
-      "lastUpdatedAt": "2026-12-03T07:04:38.771Z",
+      "lastUpdatedAt": "2026-12-04T14:44:03.547Z",
       "supersedesEstimateId": null
     },
     {
@@ -114801,6 +115501,258 @@
     }
   ],
   "sources": [
+    {
+      "id": "s_05b1da675d5a",
+      "estimateId": "e_37afa4f6aa68",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24689/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_13a90471812f",
+      "estimateId": "e_bc0e82bea255",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24692/air-plan-approval-district-of-columbia-enhanced-vehicle-emission-inspection-and-maintenance-im",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_1ba04646f185",
+      "estimateId": "e_56ffdec0e323",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Federal Sector Labor Arbitration",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24660/federal-sector-labor-arbitration",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_1ef76743d649",
+      "estimateId": "e_ccc5212ed8ce",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Foreign-Trade Zone 75; Application for Production Authority; Catalina Components Inc.; (Vehicle PRV Flaps); Chandler, Arizona",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24675/foreign-trade-zone-75-application-for-production-authority-catalina-components-inc-vehicle-prv-flaps",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_208915c8b5bd",
+      "estimateId": "e_c7515c402635",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Foreign-Trade Zone (FTZ) 152, Notification of Proposed Production Activity; The Braun Corporation; (Wheelchair-Accessible Vehicles and Mobility Transportation); Winamac, Indiana",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24669/foreign-trade-zone-ftz-152-notification-of-proposed-production-activity-the-braun-corporation",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_2db227b75e0e",
+      "estimateId": "e_211d17dc65ae",
+      "publisher": "Federal Register",
+      "title": "Federal Register: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines: Final Action",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_2e7c0d4e3447",
+      "estimateId": "e_29686b90002f",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Senior Executive Service Performance Review Board",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24674/senior-executive-service-performance-review-board",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_3e83300ce984",
+      "estimateId": "e_cc65faa2e553",
+      "publisher": "Federal Register",
+      "title": "Federal Register: AP1000 Design Certification Renewal; Withdrawal",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_4230d147013a",
+      "estimateId": "e_fe02f7fdfd7b",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Stainless Steel Flanges From India: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24665/stainless-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-antidumping-duty",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_5750f827fada",
+      "estimateId": "e_71eded687f3e",
+      "publisher": "ProPublica",
+      "title": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
+      "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
+      "publishedAt": "2026-12-04",
+      "sourceType": "secondary"
+    },
+    {
+      "id": "s_6aebc45430fd",
+      "estimateId": "e_de9c124f04bb",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Air Quality Plan; California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24691/air-quality-plan-california-mojave-desert-air-quality-management-district-graphic-arts-and-paper",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_715d2611e39a",
+      "estimateId": "e_59dfab9cc8d1",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Foreign-Trade Zone 173-Grays Harbor, Washington; Application for Reorganization/Expansion",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24672/foreign-trade-zone-173-grays-harbor-washington-application-for-reorganizationexpansion",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_847e6e163480",
+      "estimateId": "e_92f08365d5a4",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Certain Paper Plates from the People's Republic of China: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2026",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24668/certain-paper-plates-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_884ceff46e65",
+      "estimateId": "e_53742f2192b8",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From the People's Republic of China: Final Results of the Expedited Third Sunset Review of the Antidumping Duty Order",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24663/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-the-peoples-republic-of-china",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_8e35f6b3a0ef",
+      "estimateId": "e_c96e62c6c199",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Heavy Walled Rectangular Welded Carbon Steel Pipes and Tubes From the Republic of Korea: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24666/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-the-republic-of-korea-preliminary",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_99769e58a9f0",
+      "estimateId": "e_cb3d377da0d3",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Deerpath Funding V, LP; Surrender of License of Small Business Investment Company",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24670/deerpath-funding-v-lp-surrender-of-license-of-small-business-investment-company",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_adc3e4b46ff5",
+      "estimateId": "e_bc6bfe512ae9",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Foreign-Trade Zone (FTZ) 26, Notification of Proposed Production Activity; Huali Group (U.S.) LLC; (Vinyl Flooring); Chatsworth, Georgia",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24676/foreign-trade-zone-ftz-26-notification-of-proposed-production-activity-huali-group-us-llc-vinyl",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_b80b6c0b82a9",
+      "estimateId": "e_7cef6e35bec9",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Administrative Detention of Tobacco Products",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_b9485c5f7a77",
+      "estimateId": "e_01723158b037",
+      "publisher": "ProPublica",
+      "title": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up?",
+      "url": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
+      "publishedAt": "2026-12-04",
+      "sourceType": "secondary"
+    },
+    {
+      "id": "s_c6168c2562be",
+      "estimateId": "e_4bbb2f1eb6c4",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Circular Welded Carbon-Quality Steel Pipe From United Arab Emirates: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24667/circular-welded-carbon-quality-steel-pipe-from-united-arab-emirates-preliminary-results-of",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_d27ea5af3994",
+      "estimateId": "e_2efb71969240",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From China: Final Results of the Expedited Third Sunset Review of the Countervailing Duty Order",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24673/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-china-final-results-of-the",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_d319541f0aaa",
+      "estimateId": "e_18a9efd00500",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Supplement to Commission Guidance Regarding Proxy Voting Responsibilities of Investment Advisers",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24680/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_d726eb680d77",
+      "estimateId": "e_9d947e833336",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Foreign-Trade Zone (FTZ) 64, Notification of Proposed Production Activity; Sandvik Mining and Construction USA, LLC; (Rotary Drill Rigs); Alachua, Florida",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24671/foreign-trade-zone-ftz-64-notification-of-proposed-production-activity-sandvik-mining-and",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_f3f4d3466142",
+      "estimateId": "e_9ef0e839ef71",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Notice of the Rescission of Guidance Documents",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_fb13f6a8187a",
+      "estimateId": "e_b2ddd44ab980",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Certain Hot-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24664/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_fe1a3f7d4f26",
+      "estimateId": "e_b132fd7c27fd",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24690/air-plan-approval-illinois-redesignation-of-the-illinois-portion-of-the-st-louis-mo-il-area-to",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_ff2d506a1dea",
+      "estimateId": "e_013c46df1bd7",
+      "publisher": "Federal Register",
+      "title": "Federal Register: National Institute on Deafness and Other Communication Disorders; Notice of Meeting",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24678/national-institute-on-deafness-and-other-communication-disorders-notice-of-meeting",
+      "publishedAt": "2026-12-04",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_6fd1367ae8a9",
+      "estimateId": "e_505cb968d1a6",
+      "publisher": "ProPublica",
+      "title": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+      "url": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
+      "publishedAt": "2026-12-03",
+      "sourceType": "secondary"
+    },
     {
       "id": "s_0faeb4b86dda",
       "estimateId": "e_95ea6de9b7fc",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Maga Mortality",
-    "asOfDate": "2026-12-11",
-    "updatedAt": "2026-12-11T23:20:39.651Z",
+    "asOfDate": "2026-12-12",
+    "updatedAt": "2026-12-12T22:00:55.844Z",
     "notes": "Auto-updated via GitHub Actions ingestion. Review sources/estimates for correctness before treating as final."
   },
   "topics": [
@@ -42,6 +42,357 @@
     }
   ],
   "items": [
+    {
+      "id": "i_01a8be485f48",
+      "type": "policy",
+      "title": "Oil Country Tubular Goods From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_068453fffc52",
+      "type": "policy",
+      "title": "Privacy Act of 1974; System of Records",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_07e77a7182c6",
+      "type": "policy",
+      "title": "Meeting of the Advisory Committee; Meeting",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_0dfbefa17642",
+      "type": "policy",
+      "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled Into Modules, From the People's Republic of China: Final Results of Countervailing Duty Administrative Review; 2023",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_189d84a3990a",
+      "type": "policy",
+      "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “James McNeill Whistler” Exhibition",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_212e39c76318",
+      "type": "policy",
+      "title": "Notice of Determinations; Culturally Significant Object Being Imported for Exhibition-Determinations: “Tullio Lombardo's Double Portrait From the Ca' d'Oro” Exhibition",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_28462f45ca7b",
+      "type": "policy",
+      "title": "Notice of Suspension and Initiation of Debarment Proceeding",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_28c47f0b6747",
+      "type": "policy",
+      "title": "Crescent Capital BDC, Inc., et al.",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_2a1f8348f21f",
+      "type": "policy",
+      "title": "Certain Oil Country Tubular Goods From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_300894a56111",
+      "type": "policy",
+      "title": "Forged Steel Fittings From India and South Korea; Determinations",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_38c47784395b",
+      "type": "policy",
+      "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_39d5dc6e99e4",
+      "type": "policy",
+      "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_4f01f9cda71e",
+      "type": "policy",
+      "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Do Ho Suh” Exhibition",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_55fed3175334",
+      "type": "policy",
+      "title": "Sunshine Act Meetings",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_5a96f75e6216",
+      "type": "policy",
+      "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_6a696e2b1945",
+      "type": "policy",
+      "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Ancient Queenship: Art, Power, and Presence” Exhibition",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_6edf188063e0",
+      "type": "policy",
+      "title": "Union Pacific Corporation and Union Pacific Railroad Company-Control-Norfolk Southern Corporation and Norfolk Southern Railway Company",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_9459643d5774",
+      "type": "policy",
+      "title": "Agency Forms Undergoing Paperwork Reduction Act Review",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_97eed444db5e",
+      "type": "policy",
+      "title": "Providing an Order of Succession Within the Department of Justice",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_a22f6b0e4b2f",
+      "type": "policy",
+      "title": "Proposed Data Collection Submitted for Public Comment and Recommendations",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_b2da47d61869",
+      "type": "policy",
+      "title": "Pickup on Demand Service-Documentation",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_b616239b2d0d",
+      "type": "policy",
+      "title": "Nebraska, Kansas & Colorado Railway, LLC-Acquisition Exemption-BNSF Railway Company",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_b8cb5b033d71",
+      "type": "policy",
+      "title": "Large Diameter Welded Pipe From Canada: Rescission of Changed Circumstances Review",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_ba92bfc8acb7",
+      "type": "policy",
+      "title": "Office of the Secretary; Cancellation of Meeting",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_f9a8a8920b35",
+      "type": "policy",
+      "title": "Sunshine Act Meeting Notice",
+      "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-14",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_35d649a0e0b1",
+      "type": "event",
+      "title": "ProPublica: She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters.",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
+      "date": "2026-12-12",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_c5f9a0fb7fc7",
+      "type": "event",
+      "title": "ProPublica: She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleeding.",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
+      "date": "2026-12-12",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
     {
       "id": "i_01f3b2673ddc",
       "type": "policy",
@@ -61916,6 +62267,330 @@
   ],
   "estimates": [
     {
+      "id": "e_04cd6f46d38b",
+      "itemId": "i_0dfbefa17642",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.713Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_062cb72a3686",
+      "itemId": "i_a22f6b0e4b2f",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.710Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_12103747f75f",
+      "itemId": "i_6edf188063e0",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.713Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_1340cef96c15",
+      "itemId": "i_4f01f9cda71e",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.711Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_2248dfd1a012",
+      "itemId": "i_300894a56111",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.709Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_2271e1604930",
+      "itemId": "i_068453fffc52",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.712Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_2e313235faa3",
+      "itemId": "i_01a8be485f48",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.713Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_375d71a1bbba",
+      "itemId": "i_2a1f8348f21f",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.713Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_38396e0ec688",
+      "itemId": "i_f9a8a8920b35",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.708Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_515531cfcd02",
+      "itemId": "i_ba92bfc8acb7",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.712Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_7018334db4db",
+      "itemId": "i_39d5dc6e99e4",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.709Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_7ac882079ecf",
+      "itemId": "i_9459643d5774",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.710Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_925abcd5625e",
+      "itemId": "i_b2da47d61869",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.709Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_930651d4b473",
+      "itemId": "i_6a696e2b1945",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.711Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_9405c300b174",
+      "itemId": "i_55fed3175334",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.708Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_9938a33eae03",
+      "itemId": "i_212e39c76318",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.710Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_99df4db2970f",
+      "itemId": "i_07e77a7182c6",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.712Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_9ac08f6c4ef4",
+      "itemId": "i_28462f45ca7b",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.709Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_9ce2fbba30b8",
+      "itemId": "i_b8cb5b033d71",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.713Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_a68ab1a630be",
+      "itemId": "i_38c47784395b",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.711Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_cf18ee4654ea",
+      "itemId": "i_189d84a3990a",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.711Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_f0539ef0f152",
+      "itemId": "i_5a96f75e6216",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.710Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_f81bb8a13ec9",
+      "itemId": "i_b616239b2d0d",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.711Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_f86b491444be",
+      "itemId": "i_28c47f0b6747",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.712Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_fb7b41949293",
+      "itemId": "i_97eed444db5e",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "high",
+      "methodSummary": "Policy trigger record only (no death estimate attached yet).",
+      "asOfDate": "2026-12-14",
+      "lastUpdatedAt": "2026-12-12T22:00:54.706Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_29c958140d77",
+      "itemId": "i_35d649a0e0b1",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-12",
+      "lastUpdatedAt": "2026-12-12T22:00:55.840Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_7fa53d0030aa",
+      "itemId": "i_c5f9a0fb7fc7",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-12",
+      "lastUpdatedAt": "2026-12-12T22:00:55.839Z",
+      "supersedesEstimateId": null
+    },
+    {
       "id": "e_0220de232e4a",
       "itemId": "i_0dbd84e7c6d7",
       "attributionType": "direct",
@@ -62008,7 +62683,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-11",
-      "lastUpdatedAt": "2026-12-11T23:20:39.645Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.841Z",
       "supersedesEstimateId": null
     },
     {
@@ -62212,7 +62887,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-11",
-      "lastUpdatedAt": "2026-12-11T23:20:39.646Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.841Z",
       "supersedesEstimateId": null
     },
     {
@@ -62272,7 +62947,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-10",
-      "lastUpdatedAt": "2026-12-11T23:20:39.648Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.842Z",
       "supersedesEstimateId": null
     },
     {
@@ -62320,7 +62995,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-10",
-      "lastUpdatedAt": "2026-12-11T23:20:39.647Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.842Z",
       "supersedesEstimateId": null
     },
     {
@@ -62536,7 +63211,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-10",
-      "lastUpdatedAt": "2026-12-11T23:20:39.648Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.842Z",
       "supersedesEstimateId": null
     },
     {
@@ -62620,7 +63295,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-09",
-      "lastUpdatedAt": "2026-12-11T23:20:39.648Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.842Z",
       "supersedesEstimateId": null
     },
     {
@@ -62728,7 +63403,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-09",
-      "lastUpdatedAt": "2026-12-11T23:20:39.648Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.842Z",
       "supersedesEstimateId": null
     },
     {
@@ -62860,7 +63535,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-09",
-      "lastUpdatedAt": "2026-12-11T23:20:39.649Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.843Z",
       "supersedesEstimateId": null
     },
     {
@@ -62920,7 +63595,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-09",
-      "lastUpdatedAt": "2026-12-11T23:20:39.649Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.843Z",
       "supersedesEstimateId": null
     },
     {
@@ -62968,7 +63643,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-08",
-      "lastUpdatedAt": "2026-12-11T23:20:39.649Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.843Z",
       "supersedesEstimateId": null
     },
     {
@@ -63088,7 +63763,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-08",
-      "lastUpdatedAt": "2026-12-11T23:20:39.650Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.843Z",
       "supersedesEstimateId": null
     },
     {
@@ -63388,7 +64063,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-07",
-      "lastUpdatedAt": "2026-12-11T23:20:39.650Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.843Z",
       "supersedesEstimateId": null
     },
     {
@@ -63400,7 +64075,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-07",
-      "lastUpdatedAt": "2026-12-11T23:20:39.650Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.843Z",
       "supersedesEstimateId": null
     },
     {
@@ -63580,7 +64255,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-07",
-      "lastUpdatedAt": "2026-12-11T23:20:39.650Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.843Z",
       "supersedesEstimateId": null
     },
     {
@@ -63592,7 +64267,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-05",
-      "lastUpdatedAt": "2026-12-11T23:20:39.651Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.843Z",
       "supersedesEstimateId": null
     },
     {
@@ -63616,7 +64291,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-04",
-      "lastUpdatedAt": "2026-12-11T23:20:39.651Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.844Z",
       "supersedesEstimateId": null
     },
     {
@@ -63712,7 +64387,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-04",
-      "lastUpdatedAt": "2026-12-11T23:20:39.651Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.843Z",
       "supersedesEstimateId": null
     },
     {
@@ -63748,7 +64423,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-04",
-      "lastUpdatedAt": "2026-12-11T23:20:39.651Z",
+      "lastUpdatedAt": "2026-12-12T22:00:55.844Z",
       "supersedesEstimateId": null
     },
     {
@@ -119026,6 +119701,249 @@
     }
   ],
   "sources": [
+    {
+      "id": "s_013d372c8326",
+      "estimateId": "e_930651d4b473",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Ancient Queenship: Art, Power, and Presence” Exhibition",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25381/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_0db2beb6cbf1",
+      "estimateId": "e_fb7b41949293",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Providing an Order of Succession Within the Department of Justice",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_128be61b5e43",
+      "estimateId": "e_9938a33eae03",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Notice of Determinations; Culturally Significant Object Being Imported for Exhibition-Determinations: “Tullio Lombardo's Double Portrait From the Ca' d'Oro” Exhibition",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25386/notice-of-determinations-culturally-significant-object-being-imported-for-exhibition-determinations",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_145b9d847abe",
+      "estimateId": "e_cf18ee4654ea",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “James McNeill Whistler” Exhibition",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25383/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_33c1876a6151",
+      "estimateId": "e_f81bb8a13ec9",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Nebraska, Kansas & Colorado Railway, LLC-Acquisition Exemption-BNSF Railway Company",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25384/nebraska-kansas-and-colorado-railway-llc-acquisition-exemption-bnsf-railway-company",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_3998e6bed46a",
+      "estimateId": "e_9405c300b174",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Sunshine Act Meetings",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25405/sunshine-act-meetings",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_3a765b832760",
+      "estimateId": "e_2248dfd1a012",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Forged Steel Fittings From India and South Korea; Determinations",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25398/forged-steel-fittings-from-india-and-south-korea-determinations",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_3d71edfd4df8",
+      "estimateId": "e_2271e1604930",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Privacy Act of 1974; System of Records",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25377/privacy-act-of-1974-system-of-records",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_4df60e5fde90",
+      "estimateId": "e_2e313235faa3",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Oil Country Tubular Goods From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25375/oil-country-tubular-goods-from-the-republic-of-korea-preliminary-results-and-rescission-in-part-of",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_57cde4318852",
+      "estimateId": "e_9ce2fbba30b8",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Large Diameter Welded Pipe From Canada: Rescission of Changed Circumstances Review",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25372/large-diameter-welded-pipe-from-canada-rescission-of-changed-circumstances-review",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_731fbe1b0dc5",
+      "estimateId": "e_7ac882079ecf",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Agency Forms Undergoing Paperwork Reduction Act Review",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25388/agency-forms-undergoing-paperwork-reduction-act-review",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_7629844d1c0a",
+      "estimateId": "e_9ac08f6c4ef4",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Notice of Suspension and Initiation of Debarment Proceeding",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25399/notice-of-suspension-and-initiation-of-debarment-proceeding",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_85ebcebd9056",
+      "estimateId": "e_a68ab1a630be",
+      "publisher": "Federal Register",
+      "title": "Federal Register: NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_8a545e626658",
+      "estimateId": "e_f0539ef0f152",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_9497681babc5",
+      "estimateId": "e_515531cfcd02",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Office of the Secretary; Cancellation of Meeting",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25379/office-of-the-secretary-cancellation-of-meeting",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_991f5b49cd6d",
+      "estimateId": "e_925abcd5625e",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Pickup on Demand Service-Documentation",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25393/pickup-on-demand-service-documentation",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_ad8b65c738f5",
+      "estimateId": "e_38396e0ec688",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Sunshine Act Meeting Notice",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25402/sunshine-act-meeting-notice",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_af135def300d",
+      "estimateId": "e_f86b491444be",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Crescent Capital BDC, Inc., et al.",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25380/crescent-capital-bdc-inc-et-al",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_b94e2b3d2662",
+      "estimateId": "e_04cd6f46d38b",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled Into Modules, From the People's Republic of China: Final Results of Countervailing Duty Administrative Review; 2023",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25374/crystalline-silicon-photovoltaic-cells-whether-or-not-assembled-into-modules-from-the-peoples",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_cfae940ee5ac",
+      "estimateId": "e_062cb72a3686",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Proposed Data Collection Submitted for Public Comment and Recommendations",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25389/proposed-data-collection-submitted-for-public-comment-and-recommendations",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_d0e0190eec4d",
+      "estimateId": "e_99df4db2970f",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Meeting of the Advisory Committee; Meeting",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25376/meeting-of-the-advisory-committee-meeting",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_d554ebc03a62",
+      "estimateId": "e_375d71a1bbba",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Certain Oil Country Tubular Goods From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25373/certain-oil-country-tubular-goods-from-mexico-amended-final-results-of-antidumping-duty",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_d71d05cfd607",
+      "estimateId": "e_1340cef96c15",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Do Ho Suh” Exhibition",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25382/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_d7baba4e758e",
+      "estimateId": "e_7018334db4db",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_fbbd57de3afc",
+      "estimateId": "e_12103747f75f",
+      "publisher": "Federal Register",
+      "title": "Federal Register: Union Pacific Corporation and Union Pacific Railroad Company-Control-Norfolk Southern Corporation and Norfolk Southern Railway Company",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25371/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+      "publishedAt": "2026-12-14",
+      "sourceType": "primary"
+    },
+    {
+      "id": "s_04c5086ea532",
+      "estimateId": "e_29c958140d77",
+      "publisher": "ProPublica",
+      "title": "She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters.",
+      "url": "https://www.propublica.org/article/immigration-third-country-deportation-family-story",
+      "publishedAt": "2026-12-12",
+      "sourceType": "secondary"
+    },
+    {
+      "id": "s_d8142de257e3",
+      "estimateId": "e_7fa53d0030aa",
+      "publisher": "ProPublica",
+      "title": "She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleeding.",
+      "url": "https://www.propublica.org/article/vitamin-k-shots-maha-misinformation-influencers",
+      "publishedAt": "2026-12-12",
+      "sourceType": "secondary"
+    },
     {
       "id": "s_13ca7e883c82",
       "estimateId": "e_81704787de5a",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Maga Mortality",
-    "asOfDate": "2026-12-22",
-    "updatedAt": "2026-12-22T13:54:13.337Z",
+    "asOfDate": "2026-12-23",
+    "updatedAt": "2026-12-23T13:39:19.274Z",
     "notes": "Auto-updated via GitHub Actions ingestion. Review sources/estimates for correctness before treating as final."
   },
   "topics": [
@@ -42,6 +42,19 @@
     }
   ],
   "items": [
+    {
+      "id": "i_69eb89d5335b",
+      "type": "event",
+      "title": "ProPublica: One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
+      "date": "2026-12-23",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
     {
       "id": "i_06032904e649",
       "type": "policy",
@@ -147,6 +160,19 @@
       "status": "active"
     },
     {
+      "id": "i_3404b1d00117",
+      "type": "event",
+      "title": "ProPublica: Congress Passes Funding to Help Protect Against SNAP Theft",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
+      "date": "2026-12-22",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
       "id": "i_386dccac0395",
       "type": "policy",
       "title": "Notice of Intent To Designate as Abandoned Capehart Industries, Inc. Supplemental Type Certificates",
@@ -225,6 +251,19 @@
       "status": "active"
     },
     {
+      "id": "i_608356355bb6",
+      "type": "event",
+      "title": "ProPublica: 2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
+      "date": "2026-12-22",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
       "id": "i_79686dda7800",
       "type": "policy",
       "title": "Name of Information Collection: Community Surveys on Noise From a Supersonic Plane",
@@ -294,6 +333,32 @@
       "type": "policy",
       "title": "Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program",
       "summary": "Federal Register publication (auto-ingested). This is a policy trigger record; attach mortality estimates separately after analysis.",
+      "date": "2026-12-22",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_9d9946ce08e2",
+      "type": "event",
+      "title": "ProPublica: Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
+      "date": "2026-12-22",
+      "location": "United States",
+      "topicIds": [],
+      "politicianIds": [
+        "p_trump"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "i_9dc80ac986df",
+      "type": "event",
+      "title": "ProPublica: We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "summary": "ProPublica story (auto-ingested). If it includes quantifiable deaths attributable to policy, create/attach estimates manually with citations.",
       "date": "2026-12-22",
       "location": "United States",
       "topicIds": [],
@@ -64555,6 +64620,30 @@
   ],
   "estimates": [
     {
+      "id": "e_902a36a5c55f",
+      "itemId": "i_69eb89d5335b",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-23",
+      "lastUpdatedAt": "2026-12-23T13:39:19.265Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_006a21c35054",
+      "itemId": "i_3404b1d00117",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-22",
+      "lastUpdatedAt": "2026-12-23T13:39:19.270Z",
+      "supersedesEstimateId": null
+    },
+    {
       "id": "e_167c92484bdd",
       "itemId": "i_317bcff0b287",
       "attributionType": "direct",
@@ -64563,7 +64652,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.913Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64575,7 +64664,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:13.332Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.271Z",
       "supersedesEstimateId": null
     },
     {
@@ -64587,7 +64676,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.910Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64599,7 +64688,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.913Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64611,7 +64700,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.915Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64623,7 +64712,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.908Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.025Z",
       "supersedesEstimateId": null
     },
     {
@@ -64635,7 +64724,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.911Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64647,7 +64736,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.909Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64659,7 +64748,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.914Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64671,7 +64760,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.907Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.025Z",
       "supersedesEstimateId": null
     },
     {
@@ -64683,7 +64772,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.915Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64695,7 +64784,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.912Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64707,7 +64796,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.911Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64719,7 +64808,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.916Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64731,7 +64820,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.914Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64743,7 +64832,19 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.910Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_aa6283af9ed3",
+      "itemId": "i_608356355bb6",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-22",
+      "lastUpdatedAt": "2026-12-23T13:39:19.268Z",
       "supersedesEstimateId": null
     },
     {
@@ -64755,7 +64856,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.915Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64767,7 +64868,19 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.904Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.025Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_bf89d0416065",
+      "itemId": "i_9d9946ce08e2",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-22",
+      "lastUpdatedAt": "2026-12-23T13:39:19.270Z",
       "supersedesEstimateId": null
     },
     {
@@ -64779,7 +64892,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.912Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64791,7 +64904,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.912Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64803,7 +64916,19 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.914Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
+      "supersedesEstimateId": null
+    },
+    {
+      "id": "e_d31f95d0143c",
+      "itemId": "i_9dc80ac986df",
+      "attributionType": "direct",
+      "countType": "actual",
+      "value": 0,
+      "confidence": "medium",
+      "methodSummary": "Story record only (no automated extraction of death counts).",
+      "asOfDate": "2026-12-22",
+      "lastUpdatedAt": "2026-12-23T13:39:19.267Z",
       "supersedesEstimateId": null
     },
     {
@@ -64815,7 +64940,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:13.332Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.271Z",
       "supersedesEstimateId": null
     },
     {
@@ -64827,7 +64952,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.914Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64839,7 +64964,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.913Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64851,7 +64976,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.909Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.025Z",
       "supersedesEstimateId": null
     },
     {
@@ -64863,7 +64988,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.911Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.026Z",
       "supersedesEstimateId": null
     },
     {
@@ -64875,7 +65000,7 @@
       "confidence": "high",
       "methodSummary": "Policy trigger record only (no death estimate attached yet).",
       "asOfDate": "2026-12-22",
-      "lastUpdatedAt": "2026-12-22T13:54:11.906Z",
+      "lastUpdatedAt": "2026-12-23T13:39:18.025Z",
       "supersedesEstimateId": null
     },
     {
@@ -64899,7 +65024,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-21",
-      "lastUpdatedAt": "2026-12-22T13:54:13.334Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.272Z",
       "supersedesEstimateId": null
     },
     {
@@ -65007,7 +65132,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-21",
-      "lastUpdatedAt": "2026-12-22T13:54:13.333Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.271Z",
       "supersedesEstimateId": null
     },
     {
@@ -65211,7 +65336,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-19",
-      "lastUpdatedAt": "2026-12-22T13:54:13.334Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.272Z",
       "supersedesEstimateId": null
     },
     {
@@ -65271,7 +65396,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-18",
-      "lastUpdatedAt": "2026-12-22T13:54:13.334Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.272Z",
       "supersedesEstimateId": null
     },
     {
@@ -65319,7 +65444,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-18",
-      "lastUpdatedAt": "2026-12-22T13:54:13.335Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.273Z",
       "supersedesEstimateId": null
     },
     {
@@ -65379,7 +65504,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-18",
-      "lastUpdatedAt": "2026-12-22T13:54:13.335Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.273Z",
       "supersedesEstimateId": null
     },
     {
@@ -65403,7 +65528,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-18",
-      "lastUpdatedAt": "2026-12-22T13:54:13.334Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.273Z",
       "supersedesEstimateId": null
     },
     {
@@ -65571,7 +65696,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-18",
-      "lastUpdatedAt": "2026-12-22T13:54:13.334Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.272Z",
       "supersedesEstimateId": null
     },
     {
@@ -65703,7 +65828,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-17",
-      "lastUpdatedAt": "2026-12-22T13:54:13.336Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.274Z",
       "supersedesEstimateId": null
     },
     {
@@ -65739,7 +65864,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-17",
-      "lastUpdatedAt": "2026-12-22T13:54:13.335Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.273Z",
       "supersedesEstimateId": null
     },
     {
@@ -65751,7 +65876,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-17",
-      "lastUpdatedAt": "2026-12-22T13:54:13.335Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.274Z",
       "supersedesEstimateId": null
     },
     {
@@ -65823,7 +65948,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-17",
-      "lastUpdatedAt": "2026-12-22T13:54:13.335Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.273Z",
       "supersedesEstimateId": null
     },
     {
@@ -65955,7 +66080,7 @@
       "confidence": "medium",
       "methodSummary": "Story record only (no automated extraction of death counts).",
       "asOfDate": "2026-12-17",
-      "lastUpdatedAt": "2026-12-22T13:54:13.336Z",
+      "lastUpdatedAt": "2026-12-23T13:39:19.274Z",
       "supersedesEstimateId": null
     },
     {
@@ -124102,6 +124227,15 @@
   ],
   "sources": [
     {
+      "id": "s_b81a9894a78b",
+      "estimateId": "e_902a36a5c55f",
+      "publisher": "ProPublica",
+      "title": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
+      "publishedAt": "2026-12-23",
+      "sourceType": "secondary"
+    },
+    {
       "id": "s_097ab1626a86",
       "estimateId": "e_77fe7e177456",
       "publisher": "Federal Register",
@@ -124183,6 +124317,15 @@
       "sourceType": "primary"
     },
     {
+      "id": "s_54232674b9c8",
+      "estimateId": "e_bf89d0416065",
+      "publisher": "ProPublica",
+      "title": "Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert",
+      "url": "https://www.propublica.org/article/illegal-trash-dumping-adobe-mountain-vandalism-charges",
+      "publishedAt": "2026-12-22",
+      "sourceType": "secondary"
+    },
+    {
       "id": "s_57911cde642d",
       "estimateId": "e_59d4ff709301",
       "publisher": "Federal Register",
@@ -124190,6 +124333,15 @@
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26066/notice-of-intent-to-designate-as-abandoned-capehart-industries-inc-supplemental-type-certificates",
       "publishedAt": "2026-12-22",
       "sourceType": "primary"
+    },
+    {
+      "id": "s_5849b90e4afc",
+      "estimateId": "e_aa6283af9ed3",
+      "publisher": "ProPublica",
+      "title": "2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism",
+      "url": "https://www.propublica.org/article/2026-newsroom-diversity-inclusion-report",
+      "publishedAt": "2026-12-22",
+      "sourceType": "secondary"
     },
     {
       "id": "s_6d03b62054f5",
@@ -124208,6 +124360,15 @@
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf",
       "publishedAt": "2026-12-22",
       "sourceType": "primary"
+    },
+    {
+      "id": "s_767ef1548ab1",
+      "estimateId": "e_d31f95d0143c",
+      "publisher": "ProPublica",
+      "title": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+      "publishedAt": "2026-12-22",
+      "sourceType": "secondary"
     },
     {
       "id": "s_9211ee59ece3",
@@ -124271,6 +124432,15 @@
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26065/random-drug-and-alcohol-testing-percentage-rates-of-covered-aviation-employees-for-the-period-of",
       "publishedAt": "2026-12-22",
       "sourceType": "primary"
+    },
+    {
+      "id": "s_b6ebad7938b1",
+      "estimateId": "e_006a21c35054",
+      "publisher": "ProPublica",
+      "title": "Congress Passes Funding to Help Protect Against SNAP Theft",
+      "url": "https://www.propublica.org/article/congress-funding-snap-benefits-theft",
+      "publishedAt": "2026-12-22",
+      "sourceType": "secondary"
     },
     {
       "id": "s_c6f32a04fd03",
